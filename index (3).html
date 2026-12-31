@@ -1,0 +1,2287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#140826" />
+  <title>A Special New Year Surprise For Prisha ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Great+Vibes&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    /* ======================================================================
+       PRISHA 2027 — Colorful Moonlight Luxury Edition (Mobile-Safe Single File)
+       Fixes Android blank-screen/unresponsive bugs:
+       - Zero external CSS/JS dependencies (runs even via content:// viewer!)
+       - Single lightweight Canvas instead of 4 heavy DPR canvases
+       - Cross-browser dual-background rainbow border
+       - Lightweight GPU-safe gradients and glow layers
+       - Pure vector VIKASH mohar for crisp rendering on every phone
+       ====================================================================== */
+
+    :root {
+      --bg-deep: #0e0620;
+      --rose: #ff5d9e;
+      --rose-soft: #ffa3c7;
+      --gold: #ffd166;
+      --gold-bright: #fff0a8;
+      --violet: #c084fc;
+      --cyan: #38bdf8;
+      --mint: #5ef2c8;
+      --coral: #ff926b;
+      --pearl: #fff8fd;
+      --muted: #e5d8f2;
+
+      --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --script: 'Great Vibes', 'Snell Roundhand', 'Brush Script MT', Georgia, cursive;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-velvet: cubic-bezier(0.76, 0, 0.24, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: #140826;
+      color-scheme: dark;
+    }
+
+    body {
+      font-family: var(--sans);
+      color: var(--pearl);
+      background-color: #160728;
+      background-image:
+        radial-gradient(circle at 14% 12%, rgba(255, 62, 136, 0.34) 0%, transparent 42%),
+        radial-gradient(circle at 86% 18%, rgba(147, 51, 234, 0.36) 0%, transparent 44%),
+        radial-gradient(circle at 20% 82%, rgba(14, 165, 233, 0.28) 0%, transparent 45%),
+        radial-gradient(circle at 82% 84%, rgba(245, 158, 11, 0.24) 0%, transparent 42%),
+        linear-gradient(150deg, #160728 0%, #2c0d3e 36%, #181144 72%, #0b1b38 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.locked {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    /* Soft Luminous Background Glows (zero mix-blend-mode, Android GPU safe) */
+    .aurora-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .glow-blob {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.36;
+      pointer-events: none;
+    }
+    .blob-1 {
+      width: 340px; height: 340px; top: -80px; left: -90px;
+      background: radial-gradient(circle, #ff3e88 0%, transparent 70%);
+      animation: floatBlob 14s ease-in-out infinite alternate;
+    }
+    .blob-2 {
+      width: 380px; height: 380px; top: 32%; right: -120px;
+      background: radial-gradient(circle, #a855f7 0%, transparent 70%);
+      animation: floatBlob 18s ease-in-out infinite alternate-reverse;
+    }
+    .blob-3 {
+      width: 320px; height: 320px; bottom: -70px; left: 10%;
+      background: radial-gradient(circle, #38bdf8 0%, transparent 70%);
+      animation: floatBlob 16s ease-in-out infinite alternate;
+    }
+
+    /* ======================================================================
+       GLOWING CRESCENT MOON (CHAND) IN THE STARRY NIGHT SKY
+       ====================================================================== */
+    .sky-moon {
+      position: fixed;
+      top: clamp(58px, 8.5vh, 74px);
+      right: clamp(18px, 5vw, 56px);
+      width: clamp(68px, 13vw, 108px);
+      height: clamp(68px, 13vw, 108px);
+      z-index: 2;
+      pointer-events: none;
+      animation: moonFloat 7s ease-in-out infinite;
+    }
+    .moon-halo {
+      position: absolute;
+      inset: -36%;
+      border-radius: 50%;
+      background: radial-gradient(
+        circle,
+        rgba(255, 243, 196, 0.42) 0%,
+        rgba(255, 196, 224, 0.16) 42%,
+        rgba(125, 211, 252, 0.08) 65%,
+        transparent 78%
+      );
+      animation: moonPulse 5.2s ease-in-out infinite;
+    }
+    .moon-svg {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      display: block;
+      filter: drop-shadow(0 0 18px rgba(255, 238, 178, 0.65));
+    }
+    .moon-star {
+      position: absolute;
+      color: #fff6cf;
+      font-size: 0.72rem;
+      animation: twinkleMini 2.6s ease-in-out infinite;
+    }
+    .ms-1 { top: 8%; left: -10%; font-size: 0.85rem; color: #ffd166; }
+    .ms-2 { bottom: 16%; left: -18%; font-size: 0.65rem; color: #7dd3fc; animation-delay: 0.9s; }
+    .ms-3 { top: 26%; right: -12%; font-size: 0.7rem; color: #ff9ec4; animation-delay: 1.5s; }
+
+    /* Single Optimized Full-Screen Canvas (Stars + Hearts + Petals + Fireworks) */
+    #fx-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    /* ======================================================================
+       1. OPENING CURTAIN WELCOME SCREEN
+       ====================================================================== */
+    .opening-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      transition: visibility 1.05s ease, opacity 0.6s ease;
+    }
+    .curtain-panel {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 50.6%;
+      pointer-events: none;
+      transition: transform 1s var(--ease-velvet);
+      z-index: 1;
+    }
+    .curtain-top {
+      top: 0;
+      background: linear-gradient(160deg, rgba(24, 8, 46, 0.96) 0%, rgba(58, 13, 56, 0.95) 55%, rgba(25, 13, 58, 0.96) 100%);
+      border-bottom: 1.5px solid rgba(255, 209, 102, 0.36);
+    }
+    .curtain-bottom {
+      bottom: 0;
+      background: linear-gradient(20deg, rgba(12, 25, 58, 0.96) 0%, rgba(42, 13, 61, 0.95) 55%, rgba(61, 13, 46, 0.96) 100%);
+      border-top: 1.5px solid rgba(255, 93, 158, 0.36);
+    }
+    .opening-screen.is-open .curtain-top { transform: translateY(-102%); }
+    .opening-screen.is-open .curtain-bottom { transform: translateY(102%); }
+    .opening-screen.is-open .opening-stage {
+      opacity: 0;
+      transform: translateY(-18px) scale(0.95);
+      pointer-events: none;
+    }
+    .opening-screen.is-open {
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .opening-stage {
+      position: relative;
+      z-index: 5;
+      max-width: 520px;
+      width: 100%;
+      padding: 40px 26px;
+      border-radius: 28px;
+      text-align: center;
+      border: 2px solid transparent;
+      background:
+        linear-gradient(150deg, rgba(32, 12, 54, 0.92), rgba(18, 14, 46, 0.94)) padding-box,
+        linear-gradient(120deg, #ff5d9e, #ffd166, #38bdf8, #c084fc, #ff5d9e) border-box;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.56), 0 0 42px rgba(255, 93, 158, 0.22);
+      transition: opacity 0.45s ease, transform 0.55s var(--ease-out);
+    }
+
+    .crest-wrap {
+      position: relative;
+      width: 86px;
+      height: 86px;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .crest-ring-glow {
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 2px dashed rgba(255, 209, 102, 0.65);
+      animation: spinSlow 14s linear infinite;
+      pointer-events: none;
+    }
+    .crest-svg { position: relative; z-index: 1; }
+
+    .opening-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .opening-title {
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: clamp(2.3rem, 8.5vw, 3.8rem);
+      line-height: 1.08;
+      color: var(--pearl);
+    }
+    .rainbow-text {
+      background: linear-gradient(95deg, #ffd166 0%, #ff5d9e 30%, #c084fc 58%, #38bdf8 84%, #ffd166 100%);
+      background-size: 220% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: hueFlow 6s linear infinite;
+    }
+    .color-divider {
+      width: 96px;
+      height: 2px;
+      margin: 16px auto 18px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, transparent, #ff5d9e, #ffd166, #38bdf8, transparent);
+    }
+    .opening-subtitle {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(1.16rem, 3.6vw, 1.44rem);
+      color: var(--muted);
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    /* Opening button is ALWAYS immediately visible & clickable (never stuck at opacity 0) */
+    .glow-cta {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 34px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(255, 240, 200, 0.78);
+      background: linear-gradient(100deg, #ff4d8d 0%, #a855f7 50%, #f59e0b 100%);
+      background-size: 200% 100%;
+      color: #ffffff;
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      overflow: hidden;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      box-shadow: 0 10px 28px rgba(255, 77, 141, 0.45), 0 0 24px rgba(168, 85, 247, 0.35);
+      animation: hueFlow 6s linear infinite;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .glow-cta:hover, .glow-cta:active {
+      transform: scale(1.04);
+      box-shadow: 0 14px 36px rgba(255, 77, 141, 0.58), 0 0 32px rgba(255, 209, 102, 0.5);
+    }
+    .cta-label { position: relative; z-index: 2; pointer-events: none; }
+    .cta-shimmer {
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+      transform: skewX(-20deg);
+      pointer-events: none;
+      animation: shimmerSweep 2.8s infinite;
+    }
+
+    .heart-beat {
+      display: inline-block;
+      margin-left: 0.12em;
+      animation: heartBeat 1.5s ease-in-out infinite;
+    }
+
+    /* ======================================================================
+       HEADER
+       ====================================================================== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 90;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px clamp(16px, 5vw, 48px);
+      opacity: 0;
+      transform: translateY(-12px);
+      pointer-events: none;
+      border-bottom: 1px solid transparent;
+      transition: opacity 0.6s ease, transform 0.6s var(--ease-out), background 0.3s ease;
+    }
+    .site-header.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .site-header.scrolled {
+      background: rgba(18, 7, 34, 0.88);
+      border-bottom-color: rgba(255, 209, 102, 0.25);
+    }
+    .brand-mark {
+      font-family: var(--script);
+      font-size: 1.55rem;
+      color: var(--pearl);
+      text-decoration: none;
+    }
+    .brand-mark span {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-left: 4px;
+    }
+    .header-nav { display: flex; gap: clamp(12px, 3vw, 26px); }
+    .header-nav a {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .header-nav a:hover { color: var(--gold); }
+
+    /* ======================================================================
+       MAIN LAYOUT
+       ====================================================================== */
+    .main-content {
+      position: relative;
+      z-index: 12;
+    }
+    .main-content.is-hidden {
+      display: none;
+    }
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 clamp(14px, 4vw, 40px);
+    }
+    .section {
+      padding: clamp(64px, 9vw, 118px) 0;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .div-line {
+      flex: 1;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, #ff5d9e, #ffd166, #38bdf8, transparent);
+    }
+    .div-gems { font-size: 1rem; letter-spacing: 0.2em; }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: clamp(32px, 5vw, 58px);
+    }
+    .section-badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .badge-violet {
+      color: #f0abfc;
+      background: rgba(192, 132, 252, 0.18);
+      border: 1px solid rgba(192, 132, 252, 0.45);
+    }
+    .badge-gold {
+      color: #fde68a;
+      background: rgba(255, 209, 102, 0.18);
+      border: 1px solid rgba(255, 209, 102, 0.5);
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: clamp(2rem, 5.4vw, 3.4rem);
+      line-height: 1.12;
+      color: var(--pearl);
+    }
+    .section-sub {
+      margin-top: 8px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(1.06rem, 2.5vw, 1.28rem);
+      color: var(--muted);
+    }
+
+    /* ======================================================================
+       2. HERO + IMMEDIATE COLORFUL TYPED NOTE & VIKASH MOHAR
+       ====================================================================== */
+    .opening-showcase {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(66px, 8vh, 88px) clamp(12px, 3.6vw, 30px) clamp(44px, 6vh, 68px);
+    }
+    .showcase-inner {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .hero-compact {
+      text-align: center;
+      margin-bottom: clamp(16px, 2.6vh, 24px);
+    }
+    .hero-meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 15px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 209, 102, 0.44);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+    }
+    .meta-dot {
+      width: 5px; height: 5px; border-radius: 50%;
+      background: linear-gradient(135deg, #ff5d9e, #ffd166);
+    }
+
+    .hero-lockup {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: clamp(10px, 2.4vw, 24px);
+      margin-bottom: 6px;
+    }
+    .year-3d-stage { perspective: 900px; }
+    .year-3d {
+      display: inline-flex;
+      gap: 3px;
+      transform-style: preserve-3d;
+      transition: transform 0.24s var(--ease-out);
+    }
+    .year-digit {
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: clamp(3.2rem, 10vw, 5.4rem);
+      line-height: 0.92;
+      filter: drop-shadow(0 4px 0 rgba(36, 10, 44, 0.85)) drop-shadow(0 10px 20px rgba(0, 0, 0, 0.45));
+    }
+    .d1 { background: linear-gradient(180deg, #fff6c2, #ffd166 55%, #f97316); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .d2 { background: linear-gradient(180deg, #ffe4f1, #ff5d9e 55%, #e11d74); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .d3 { background: linear-gradient(180deg, #f3e8ff, #c084fc 55%, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .d4 { background: linear-gradient(180deg, #e0f2fe, #38bdf8 55%, #10b981); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+    .hero-name {
+      font-family: var(--script);
+      font-size: clamp(2.7rem, 8.6vw, 4.3rem);
+      font-weight: 400;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+    }
+    .name-glow {
+      background: linear-gradient(95deg, #fff0f7, #ff85b3, #ffd166);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 14px rgba(255, 93, 158, 0.42));
+    }
+    .hero-quote-compact {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(0.96rem, 2.3vw, 1.2rem);
+      color: var(--muted);
+      max-width: 560px;
+      margin: 0 auto;
+      line-height: 1.45;
+    }
+
+    /* Dual-background rainbow rim card — 100% Android WebView safe! */
+    .note-card {
+      position: relative;
+      width: 100%;
+      border-radius: 24px;
+      padding: clamp(24px, 3.6vw, 42px) clamp(18px, 4.2vw, 48px) clamp(20px, 3vw, 30px);
+      border: 2px solid transparent;
+      background:
+        linear-gradient(148deg, rgba(44, 14, 62, 0.92) 0%, rgba(22, 12, 48, 0.94) 55%, rgba(14, 24, 54, 0.93) 100%) padding-box,
+        linear-gradient(125deg, #ff5d9e, #ffd166, #5ef2c8, #38bdf8, #c084fc, #ff5d9e) border-box;
+      box-shadow:
+        0 26px 68px rgba(0, 0, 0, 0.56),
+        0 0 34px rgba(255, 93, 158, 0.18),
+        0 0 42px rgba(56, 189, 248, 0.14);
+      overflow: visible;
+    }
+    .note-card.stamp-shake {
+      animation: stampImpactShake 0.36s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+    }
+    .note-watermark {
+      position: absolute;
+      right: 16px;
+      bottom: 6px;
+      font-family: var(--serif);
+      font-size: clamp(4.8rem, 14vw, 8.8rem);
+      font-weight: 700;
+      color: rgba(255, 209, 102, 0.06);
+      line-height: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .note-top-bar {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .note-seal-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff4d8d, #a855f7, #f59e0b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .note-doc-meta { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+    .note-dateline {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .note-status {
+      font-size: 0.7rem;
+      color: #86efac;
+      letter-spacing: 0.04em;
+    }
+    .note-ref {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--rose-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 93, 158, 0.15);
+      border: 1px solid rgba(255, 93, 158, 0.35);
+      white-space: nowrap;
+    }
+
+    .note-progress-track {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 3px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.12);
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    #note-progress-bar {
+      display: block;
+      width: 0%;
+      height: 100%;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #ffd166, #ff5d9e, #c084fc, #38bdf8, #5ef2c8);
+    }
+
+    .note-body {
+      position: relative;
+      z-index: 2;
+      min-height: 240px;
+      padding: clamp(14px, 2.6vw, 22px);
+      border-radius: 16px;
+      background: rgba(10, 4, 24, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .typed-letter {
+      display: inline;
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: clamp(1.12rem, 2.7vw, 1.44rem);
+      line-height: 1.7;
+      white-space: normal;
+    }
+    .typed-word { display: inline-block; white-space: nowrap; }
+    .typed-space { display: inline; }
+    .typed-char {
+      display: inline-block;
+      animation: charPopIn 0.22s cubic-bezier(0.22, 1.3, 0.36, 1) forwards;
+    }
+
+    /* Vibrant Note Text Colors */
+    .c-pearl { color: #fff7fc; }
+    .c-greeting { font-size: 1.16em; font-weight: 700; color: #ffd166; text-shadow: 0 0 12px rgba(255, 209, 102, 0.5); }
+    .c-rose { color: #ff7bb0; text-shadow: 0 0 10px rgba(255, 93, 158, 0.42); }
+    .c-gold { color: #fde047; text-shadow: 0 0 10px rgba(253, 224, 71, 0.4); }
+    .c-mint { color: #5ef2c8; text-shadow: 0 0 10px rgba(94, 242, 200, 0.4); }
+    .c-violet { color: #d8b4fe; text-shadow: 0 0 10px rgba(192, 132, 252, 0.42); }
+    .c-cyan { color: #67e8f9; text-shadow: 0 0 10px rgba(56, 189, 248, 0.42); }
+    .c-coral { color: #ff9f76; text-shadow: 0 0 10px rgba(255, 146, 107, 0.4); }
+    .c-heart { display: inline-block; }
+    .c-final { font-size: 1.12em; font-weight: 700; letter-spacing: 0.03em; }
+    .c-rb-0 { color: #ffd166; }
+    .c-rb-1 { color: #ff7bb0; }
+    .c-rb-2 { color: #c084fc; }
+    .c-rb-3 { color: #67e8f9; }
+    .c-rb-4 { color: #5ef2c8; }
+    .c-rb-5 { color: #ff9f76; }
+
+    .typing-cursor {
+      display: inline-block;
+      width: 3px;
+      height: 1.1em;
+      margin-left: 3px;
+      vertical-align: -0.16em;
+      border-radius: 3px;
+      background: linear-gradient(180deg, #ffd166, #ff5d9e, #38bdf8);
+      animation: blinkCaret 0.72s steps(1) infinite;
+    }
+
+    /* ======================================================================
+       OFFICIAL VIKASH RUBBER STAMP ("SARKARI MOHAR") — PURE VECTOR, 100% SAFE
+       ====================================================================== */
+    .seal-zone {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 136px;
+      margin-top: 14px;
+      padding: 6px 4px 0;
+    }
+    .signature-meta { display: flex; flex-direction: column; gap: 5px; padding-bottom: 12px; }
+    .sig-caption {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.14rem;
+      font-weight: 600;
+      color: var(--gold);
+    }
+    .sig-date {
+      font-size: 0.64rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #a5b4fc;
+    }
+    .sig-line {
+      width: 140px;
+      height: 2px;
+      margin-top: 6px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, #ff5d9e, #ffd166, transparent);
+    }
+
+    .stamp-slot {
+      position: relative;
+      width: 148px;
+      height: 148px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .stamp-slot::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1.5px dashed rgba(255, 209, 102, 0.36);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .stamp-placeholder-label {
+      font-size: 0.56rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(255, 224, 240, 0.48);
+      pointer-events: none;
+    }
+    .stamp-slot.is-stamped .stamp-placeholder-label { opacity: 0; }
+
+    .stamp-shockwave {
+      position: absolute;
+      inset: 14px;
+      border-radius: 50%;
+      opacity: 0;
+      transform: scale(0.75);
+      pointer-events: none;
+    }
+    .wave-1 { border: 2.5px solid rgba(255, 77, 133, 0.85); }
+    .wave-2 { border: 2px solid rgba(255, 209, 102, 0.8); }
+    .wave-1.pulse { animation: stampWave 0.65s var(--ease-out) forwards; }
+    .wave-2.pulse { animation: stampWave 0.88s var(--ease-out) 0.08s forwards; }
+
+    .stamp-confetti { position: absolute; inset: 0; pointer-events: none; }
+    .confetti-bit {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 7px;
+      height: 7px;
+      border-radius: 2px;
+      animation: confettiPop 0.85s var(--ease-out) forwards;
+    }
+
+    .mohar-wrapper {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-18px, -44px) scale(2.6) rotate(-25deg);
+      filter: drop-shadow(0 0 14px rgba(255, 77, 121, 0.4));
+    }
+    .mohar-svg { width: 100%; height: 100%; display: block; }
+    .mohar-wrapper.stamped {
+      animation: moharSlam 0.44s cubic-bezier(0.22, 1.38, 0.36, 1) forwards;
+    }
+
+    .note-actions {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .note-action-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      cursor: pointer;
+      touch-action: manipulation;
+      border: 1px solid transparent;
+    }
+    .accent-rose { color: #ffe4f1; background: rgba(255, 77, 141, 0.28); border-color: rgba(255, 119, 173, 0.58); }
+    .accent-gold { color: #fef3c7; background: rgba(255, 209, 102, 0.2); border-color: rgba(255, 209, 102, 0.55); }
+    .accent-cyan { color: #e0f2fe; background: rgba(56, 189, 248, 0.22); border-color: rgba(56, 189, 248, 0.55); }
+
+    /* ======================================================================
+       3. PRISMATIC CRYSTAL GLASS-SCREEN GALLERY
+       ====================================================================== */
+    .glass-pane {
+      position: relative;
+      overflow: hidden;
+      background: #140826;
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.36), 0 18px 46px rgba(0, 0, 0, 0.5);
+    }
+    .prism-border {
+      border-color: rgba(255, 209, 102, 0.52);
+      box-shadow: 0 20px 54px rgba(0, 0, 0, 0.55), 0 0 28px rgba(255, 93, 158, 0.2);
+    }
+    .glass-reflection-static {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+      background: linear-gradient(132deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 224, 244, 0.05) 26%, transparent 50%, rgba(56, 189, 248, 0.05) 100%);
+    }
+    .glass-gleam {
+      position: absolute;
+      top: -20%;
+      left: -140%;
+      width: 72%;
+      height: 140%;
+      transform: skewX(-24deg);
+      pointer-events: none;
+      z-index: 4;
+      background: linear-gradient(105deg, transparent 8%, rgba(255, 93, 158, 0.16) 28%, rgba(255, 255, 255, 0.66) 46%, rgba(255, 209, 102, 0.34) 54%, rgba(56, 189, 248, 0.18) 64%, transparent 88%);
+      animation: crystalSweep 5.2s var(--ease-out) infinite;
+    }
+
+    .cinema-frame { max-width: 880px; margin: 0 auto clamp(44px, 6vw, 76px); }
+    .cinema-viewport { aspect-ratio: 16 / 10; border-radius: 20px; cursor: pointer; }
+    .slideshow-backdrop {
+      position: absolute;
+      inset: -8%;
+      width: 116%;
+      height: 116%;
+      object-fit: cover;
+      filter: blur(28px) brightness(0.42);
+      z-index: 0;
+    }
+    .slideshow-img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: opacity 0.38s ease;
+    }
+    .slideshow-img.is-swapping { opacity: 0; }
+
+    .slide-progress-track {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      height: 3px; background: rgba(255, 255, 255, 0.14); z-index: 5;
+    }
+    #slide-progress-bar {
+      display: block; width: 0%; height: 100%;
+      background: linear-gradient(90deg, #ff5d9e, #ffd166, #38bdf8, #5ef2c8);
+    }
+
+    .cinema-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 4px 8px;
+    }
+    .cinema-info { display: flex; align-items: baseline; gap: 12px; }
+    .mono-counter { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; color: var(--gold); }
+    .cinema-caption { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 1.2rem; color: var(--pearl); }
+    .cinema-controls { display: flex; gap: 8px; }
+    .circle-btn {
+      width: 38px; height: 38px; border-radius: 50%;
+      border: 1px solid rgba(255, 209, 102, 0.52);
+      background: rgba(34, 14, 58, 0.85);
+      color: var(--pearl); font-size: 1rem;
+      cursor: pointer; touch-action: manipulation;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .slideshow-dots { display: flex; justify-content: center; gap: 8px; margin-top: 8px; }
+    .slideshow-dots span { width: 8px; height: 8px; border-radius: 99px; background: rgba(255, 255, 255, 0.26); transition: all 0.25s ease; }
+    .slideshow-dots span.active { width: 22px; background: linear-gradient(90deg, #ff5d9e, #ffd166, #38bdf8); }
+
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(16px, 3vw, 30px);
+      align-items: start;
+    }
+    .plate-card {
+      cursor: pointer;
+      padding: 9px 9px 13px;
+      border-radius: 18px;
+      background: rgba(30, 12, 54, 0.72);
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      transition: transform 0.35s var(--ease-out), box-shadow 0.3s ease;
+    }
+    .plate-card.offset { margin-top: 32px; }
+    .plate-glass { aspect-ratio: 4 / 5; border-radius: 12px; }
+    .plate-glass img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      transition: transform 0.6s ease;
+    }
+    .plate-card:hover .plate-glass img { transform: scale(1.05); }
+
+    .tone-rose { border-color: rgba(255, 93, 158, 0.5); }
+    .tone-violet { border-color: rgba(192, 132, 252, 0.52); }
+    .tone-mint { border-color: rgba(94, 242, 200, 0.5); }
+    .tone-coral { border-color: rgba(255, 146, 107, 0.52); }
+    .tone-cyan { border-color: rgba(56, 189, 248, 0.52); }
+    .tone-gold { border-color: rgba(255, 209, 102, 0.56); }
+
+    .plate-card[data-index="0"] .glass-gleam { animation-delay: 0.2s; }
+    .plate-card[data-index="1"] .glass-gleam { animation-delay: 1.0s; }
+    .plate-card[data-index="2"] .glass-gleam { animation-delay: 1.8s; }
+    .plate-card[data-index="3"] .glass-gleam { animation-delay: 2.6s; }
+    .plate-card[data-index="4"] .glass-gleam { animation-delay: 3.4s; }
+    .plate-card[data-index="5"] .glass-gleam { animation-delay: 4.2s; }
+
+    .plate-meta { display: flex; align-items: baseline; justify-content: space-between; padding: 10px 4px 2px; }
+    .plate-num { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.16em; color: var(--gold); }
+    .plate-title { font-family: var(--serif); font-size: 1.1rem; font-weight: 600; color: var(--pearl); }
+
+    /* ======================================================================
+       4. FINALE SECTION
+       ====================================================================== */
+    .finale-section { padding-bottom: clamp(96px, 13vw, 140px); }
+    .finale-card {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: clamp(42px, 6vw, 62px) clamp(20px, 5vw, 44px);
+      border-radius: 28px;
+      border: 2px solid transparent;
+      background:
+        linear-gradient(148deg, rgba(52, 16, 68, 0.9), rgba(20, 14, 52, 0.93), rgba(14, 34, 62, 0.92)) padding-box,
+        linear-gradient(125deg, #ffd166, #ff5d9e, #c084fc, #38bdf8, #5ef2c8, #ffd166) border-box;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.54), 0 0 42px rgba(255, 93, 158, 0.2);
+    }
+    .finale-title { font-family: var(--serif); font-weight: 700; font-size: clamp(1.9rem, 5.4vw, 3.2rem); line-height: 1.16; margin-bottom: 14px; }
+    .finale-line { font-family: var(--serif); font-style: italic; font-size: clamp(1.16rem, 3vw, 1.54rem); color: var(--pearl); margin-bottom: 10px; }
+    .finale-sub { font-size: 0.84rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mint); margin-bottom: 20px; }
+    .finale-year {
+      font-family: var(--serif); font-weight: 700; font-size: clamp(1.85rem, 5.4vw, 3.1rem); letter-spacing: 0.12em;
+      background: linear-gradient(90deg, #ffd166, #ff5d9e, #c084fc, #38bdf8);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      margin-bottom: 28px;
+    }
+    .sky-hint { margin-top: 16px; font-size: 0.78rem; color: var(--muted); }
+
+    .site-footer {
+      text-align: center;
+      padding: 0 20px calc(104px + env(safe-area-inset-bottom, 0px));
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .footer-bar {
+      width: 96px; height: 2px; margin: 0 auto 16px; border-radius: 2px;
+      background: linear-gradient(90deg, transparent, #ff5d9e, #ffd166, #38bdf8, transparent);
+    }
+    .site-footer strong { color: var(--gold); }
+
+    /* ======================================================================
+       LIGHTBOX & MUSIC PLAYER
+       ====================================================================== */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 260;
+      background: rgba(12, 4, 24, 0.95);
+      display: flex; align-items: center; justify-content: center; padding: 18px;
+    }
+    .lightbox.is-hidden { display: none; }
+    .lightbox-stage { max-width: 90vw; max-height: 88vh; text-align: center; }
+    .lightbox-glass { display: inline-block; border-radius: 14px; line-height: 0; }
+    .lightbox-glass img { max-width: 86vw; max-height: 75vh; object-fit: contain; display: block; }
+    .lightbox-footer { margin-top: 12px; display: flex; align-items: baseline; justify-content: center; gap: 12px; }
+    .lightbox-caption { font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--pearl); }
+    .lightbox-btn {
+      position: fixed; width: 44px; height: 44px; border-radius: 50%;
+      border: 1.5px solid rgba(255, 209, 102, 0.58);
+      background: rgba(34, 12, 58, 0.9); color: var(--pearl);
+      font-size: 1.5rem; cursor: pointer; touch-action: manipulation;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .lightbox-btn.close { top: 18px; right: 18px; }
+    .lightbox-btn.prev { left: 12px; top: 50%; transform: translateY(-50%); }
+    .lightbox-btn.next { right: 12px; top: 50%; transform: translateY(-50%); }
+
+    .music-dock {
+      position: fixed;
+      right: 14px;
+      bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+      z-index: 150;
+      display: flex; align-items: center; gap: 10px;
+      padding: 7px 14px 7px 7px;
+      border-radius: 999px;
+      background: rgba(24, 10, 44, 0.9);
+      border: 1.5px solid rgba(255, 209, 102, 0.48);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5), 0 0 18px rgba(255, 93, 158, 0.22);
+    }
+    .music-btn {
+      width: 38px; height: 38px; border-radius: 50%; border: none;
+      background: linear-gradient(135deg, #ff4d8d, #a855f7, #f59e0b);
+      color: #ffffff; cursor: pointer; touch-action: manipulation;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .music-info { display: flex; flex-direction: column; gap: 4px; min-width: 58px; }
+    .music-title { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+    .eq-bars { display: flex; align-items: flex-end; gap: 3px; height: 12px; }
+    .eq-bars span { width: 3px; height: 4px; border-radius: 3px; }
+    .eq-bars span:nth-child(1) { background: #ff5d9e; }
+    .eq-bars span:nth-child(2) { background: #ffd166; }
+    .eq-bars span:nth-child(3) { background: #5ef2c8; }
+    .eq-bars span:nth-child(4) { background: #38bdf8; }
+    .eq-bars span:nth-child(5) { background: #c084fc; }
+    .eq-bars.playing span { animation: eqBounce 0.85s ease-in-out infinite; }
+    .eq-bars.playing span:nth-child(2) { animation-delay: 0.14s; }
+    .eq-bars.playing span:nth-child(3) { animation-delay: 0.28s; }
+    .eq-bars.playing span:nth-child(4) { animation-delay: 0.42s; }
+    .eq-bars.playing span:nth-child(5) { animation-delay: 0.56s; }
+
+    .volume-control { display: flex; align-items: center; gap: 6px; }
+    .mute-btn { background: none; border: none; color: var(--pearl); cursor: pointer; display: inline-flex; padding: 2px; }
+    #volume-slider {
+      -webkit-appearance: none; appearance: none;
+      width: 54px; height: 3px; border-radius: 3px;
+      background: linear-gradient(90deg, #ff5d9e, #ffd166, #38bdf8);
+      outline: none; cursor: pointer;
+    }
+    #volume-slider::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none;
+      width: 12px; height: 12px; border-radius: 50%; background: #ffffff; cursor: pointer;
+    }
+    #volume-slider::-moz-range-thumb {
+      width: 12px; height: 12px; border: none; border-radius: 50%; background: #ffffff; cursor: pointer;
+    }
+
+    /* Visible by default so nothing can EVER get stuck invisible on Android */
+    .reveal-card {
+      opacity: 1;
+      transform: translateY(0);
+      transition: transform 0.7s var(--ease-out), opacity 0.7s ease;
+    }
+    .reveal-card.pre-anim {
+      opacity: 0;
+      transform: translateY(26px);
+    }
+
+    /* Keyframes */
+    @keyframes floatBlob { 0% { transform: translate(0, 0); } 100% { transform: translate(28px, -22px); } }
+    @keyframes moonFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    @keyframes moonPulse { 0%, 100% { opacity: 0.8; transform: scale(0.96); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes twinkleMini { 0%, 100% { opacity: 0.35; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.2); } }
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+    @keyframes hueFlow { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+    @keyframes shimmerSweep { 0% { left: -120%; } 45%, 100% { left: 160%; } }
+    @keyframes heartBeat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(1); } 45% { transform: scale(1.14); } }
+    @keyframes charPopIn {
+      0% { opacity: 0; transform: translateY(6px) scale(0.82); }
+      65% { opacity: 1; transform: translateY(-1px) scale(1.05); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes blinkCaret { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes crystalSweep { 0% { left: -140%; opacity: 0; } 12% { opacity: 1; } 40% { left: 150%; opacity: 1; } 41%, 100% { left: 150%; opacity: 0; } }
+    @keyframes eqBounce { 0%, 100% { height: 4px; } 50% { height: 12px; } }
+    @keyframes moharSlam {
+      0% { opacity: 0; transform: translate(-18px, -44px) scale(2.6) rotate(-25deg); }
+      42% { opacity: 0.98; transform: translate(0, 2px) scale(0.92) rotate(-11deg); }
+      66% { opacity: 0.95; transform: translate(0, -1px) scale(1.03) rotate(-10.5deg); }
+      100% { opacity: 0.95; transform: translate(0, 0) scale(1) rotate(-11deg); }
+    }
+    @keyframes stampWave { 0% { opacity: 0.85; transform: scale(0.8); } 100% { opacity: 0; transform: scale(1.56); } }
+    @keyframes stampImpactShake {
+      0% { transform: translate(0, 0); }
+      20% { transform: translate(-2px, 3px); }
+      45% { transform: translate(2px, -2px); }
+      70% { transform: translate(-1px, 1px); }
+      100% { transform: translate(0, 0); }
+    }
+    @keyframes confettiPop {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(0deg); }
+      100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.45) rotate(var(--rot)); }
+    }
+
+    @media (max-width: 900px) {
+      .editorial-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .plate-card.offset { margin-top: 0; }
+      .plate-card:nth-child(even) { margin-top: 20px; }
+    }
+    @media (max-width: 600px) {
+      .opening-showcase { align-items: flex-start; padding: 62px 12px 92px; }
+      .note-card { border-radius: 20px; padding: 20px 14px 18px; }
+      .note-body { min-height: 210px; padding: 14px 12px; }
+      .typed-letter { font-size: 1.04rem; line-height: 1.62; }
+      .note-ref { display: none; }
+      .seal-zone { min-height: 118px; align-items: center; }
+      .stamp-slot { width: 122px; height: 122px; }
+      .sig-line { width: 108px; }
+      .cinema-viewport { aspect-ratio: 4 / 5; border-radius: 16px; }
+      .editorial-grid { grid-template-columns: repeat(2, 1fr); gap: 11px; }
+      .plate-card { padding: 6px 6px 10px; border-radius: 14px; }
+      .plate-card:nth-child(even) { margin-top: 14px; }
+      .plate-title { font-size: 0.94rem; }
+      .music-dock { right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); padding: 6px 12px 6px 6px; gap: 8px; }
+      #volume-slider { width: 44px; }
+    }
+  </style>
+</head>
+<body class="locked">
+  <!-- Soft Mobile-Safe Colorful Background Glows -->
+  <div class="aurora-layer" aria-hidden="true">
+    <span class="glow-blob blob-1"></span>
+    <span class="glow-blob blob-2"></span>
+    <span class="glow-blob blob-3"></span>
+  </div>
+
+  <!-- Glowing Crescent Moon (Chand) in the Starry Sky -->
+  <div class="sky-moon" aria-hidden="true">
+    <div class="moon-halo"></div>
+    <svg class="moon-svg" viewBox="0 0 120 120" fill="none">
+      <defs>
+        <linearGradient id="moonGrad" x1="20" y1="15" x2="98" y2="105" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#fffef2" />
+          <stop offset="48%" stop-color="#ffeaa7" />
+          <stop offset="100%" stop-color="#f7b7a3" />
+        </linearGradient>
+      </defs>
+      <path d="M84 82.5A40 40 0 1 1 65.5 14.2 31.5 31.5 0 0 0 84 82.5z" fill="url(#moonGrad)" />
+    </svg>
+    <span class="moon-star ms-1">✦</span>
+    <span class="moon-star ms-2">✧</span>
+    <span class="moon-star ms-3">✦</span>
+  </div>
+
+  <!-- Single High-Performance Canvas: Stars, Rising Hearts, Rose Petals & Fireworks -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- 1. OPENING WELCOME CURTAIN -->
+  <section id="opening-screen" class="opening-screen" aria-label="Welcome Surprise">
+    <div class="curtain-panel curtain-top" aria-hidden="true"></div>
+    <div class="curtain-panel curtain-bottom" aria-hidden="true"></div>
+
+    <div class="opening-stage">
+      <div class="crest-wrap" aria-hidden="true">
+        <div class="crest-ring-glow"></div>
+        <svg class="crest-svg" viewBox="0 0 96 96" width="80" height="80" fill="none">
+          <defs>
+            <linearGradient id="crestGrad" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ffd166" />
+              <stop offset="45%" stop-color="#ff5d9e" />
+              <stop offset="100%" stop-color="#38bdf8" />
+            </linearGradient>
+          </defs>
+          <circle cx="48" cy="48" r="42" stroke="url(#crestGrad)" stroke-width="2" />
+          <text x="48" y="59" text-anchor="middle" font-family="Great Vibes, Georgia, cursive" font-size="42" fill="url(#crestGrad)">P</text>
+        </svg>
+      </div>
+
+      <p class="opening-eyebrow">Something Special Is Waiting For You...</p>
+      <h1 class="opening-title">
+        <span class="rainbow-text">Dear PRISHA</span>
+        <span class="heart-beat">❤️</span>
+      </h1>
+      <div class="color-divider" aria-hidden="true"></div>
+      <p class="opening-subtitle">Someone has created a little world just for you...</p>
+
+      <button id="open-surprise-btn" class="glow-cta" type="button" onclick="window.__openSurprise && window.__openSurprise()">
+        <span class="cta-shimmer" aria-hidden="true"></span>
+        <span class="cta-label">OPEN YOUR SURPRISE ✨</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Minimal Fixed Header -->
+  <header id="site-header" class="site-header" aria-label="Primary Navigation">
+    <a href="#hero-letter" class="brand-mark">Prisha <span>2027</span></a>
+    <nav class="header-nav">
+      <a href="#hero-letter">Note</a>
+      <a href="#gallery">Memories</a>
+      <a href="#finale">Wish</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="main-content is-hidden" aria-hidden="true">
+
+    <!-- 2. COMPACT COLORFUL HERO + IMMEDIATE TYPED NOTE & VIKASH MOHAR -->
+    <section id="hero-letter" class="opening-showcase">
+      <div class="showcase-inner">
+        <div class="hero-compact">
+          <div class="hero-meta-pill">
+            <span>✨ Happy New Year</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span>01 Jan 2027 ✨</span>
+          </div>
+
+          <div class="hero-lockup">
+            <div class="year-3d-stage" aria-label="2027">
+              <div class="year-3d" id="year-3d">
+                <span class="year-digit d1">2</span>
+                <span class="year-digit d2">0</span>
+                <span class="year-digit d3">2</span>
+                <span class="year-digit d4">7</span>
+              </div>
+            </div>
+            <h1 class="hero-name">
+              <span class="name-glow">PRISHA</span>
+              <span class="heart-beat">❤️</span>
+            </h1>
+          </div>
+
+          <p class="hero-quote-compact">
+            May Your Every Day Be Filled With Happiness, Love &amp; Beautiful Memories.
+          </p>
+        </div>
+
+        <article id="stationery-card" class="note-card">
+          <div class="note-watermark" aria-hidden="true">2027</div>
+
+          <div class="note-top-bar">
+            <div class="note-seal-badge" aria-hidden="true"><span>❤️</span></div>
+            <div class="note-doc-meta">
+              <p class="note-dateline">New Year&rsquo;s Special Note &middot; 2027</p>
+              <p class="note-status" id="typing-status">Preparing your message...</p>
+            </div>
+            <span class="note-ref">Ref. VP / 2027</span>
+          </div>
+
+          <div class="note-progress-track" aria-hidden="true">
+            <span id="note-progress-bar"></span>
+          </div>
+
+          <div class="note-body">
+            <div id="typed-letter" class="typed-letter" aria-live="polite"></div>
+            <span id="typing-cursor" class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <!-- Official Circular VIKASH Mohar (Pure Vector — Renders Sharp on Every Phone) -->
+          <div class="seal-zone" aria-label="Official Seal of Vikash">
+            <div class="signature-meta">
+              <span class="sig-caption">Sealed &amp; Signed With Love</span>
+              <span class="sig-date">Dated: 01 January 2027</span>
+              <span class="sig-line" aria-hidden="true"></span>
+            </div>
+
+            <div class="stamp-slot">
+              <span class="stamp-placeholder-label">Official Seal</span>
+              <div class="stamp-shockwave wave-1" id="stamp-shockwave-1" aria-hidden="true"></div>
+              <div class="stamp-shockwave wave-2" id="stamp-shockwave-2" aria-hidden="true"></div>
+              <div class="stamp-confetti" id="stamp-confetti" aria-hidden="true"></div>
+
+              <div class="mohar-wrapper" id="vikash-mohar" aria-hidden="true">
+                <svg class="mohar-svg" viewBox="0 0 220 220" width="148" height="148" role="img" aria-label="Vikash Official Stamp">
+                  <defs>
+                    <linearGradient id="moharGrad" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#ff3b6b" />
+                      <stop offset="52%" stop-color="#ff4d79" />
+                      <stop offset="100%" stop-color="#ff8c42" />
+                    </linearGradient>
+                    <path id="moharTopArc" d="M 35,110 A 75,75 0 0,1 185,110" fill="none" />
+                    <path id="moharBottomArc" d="M 27,110 A 83,83 0 0,0 193,110" fill="none" />
+                  </defs>
+                  <g fill="url(#moharGrad)" stroke="url(#moharGrad)">
+                    <circle cx="110" cy="110" r="102" fill="none" stroke-width="4.6" stroke-dasharray="28 1.5 52 1.2 44 1.6 60 1.3" />
+                    <circle cx="110" cy="110" r="93" fill="none" stroke-width="1.6" stroke-dasharray="18 1.4 38 1.2 28 1.5" />
+                    <path d="M 52,82 A 64,64 0 0,1 168,82" fill="none" stroke-width="1.5" stroke-dasharray="2.5 2.8" />
+                    <path d="M 52,138 A 64,64 0 0,0 168,138" fill="none" stroke-width="1.5" stroke-dasharray="2.5 2.8" />
+
+                    <text font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10.8" font-weight="700" letter-spacing="2.1" stroke="none">
+                      <textPath href="#moharTopArc" startOffset="50%" text-anchor="middle">SEALED WITH LOVE &bull; 2027</textPath>
+                    </text>
+                    <text font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10.6" font-weight="700" letter-spacing="2.2" stroke="none">
+                      <textPath href="#moharBottomArc" startOffset="50%" text-anchor="middle">FOR PRISHA &bull; 01.01.2027</textPath>
+                    </text>
+
+                    <polygon points="31,105 32.5,109 36.8,109 33.4,111.5 34.6,115.6 31,113.2 27.4,115.6 28.6,111.5 25.2,109 29.5,109" stroke="none" />
+                    <polygon points="189,105 190.5,109 194.8,109 191.4,111.5 192.6,115.6 189,113.2 185.4,115.6 186.6,111.5 183.2,109 187.5,109" stroke="none" />
+
+                    <line x1="21.5" y1="82" x2="198.5" y2="82" stroke-width="2.2" />
+                    <line x1="19.5" y1="86.5" x2="200.5" y2="86.5" stroke-width="0.9" />
+                    <line x1="19.5" y1="133.5" x2="200.5" y2="133.5" stroke-width="0.9" />
+                    <line x1="21.5" y1="138" x2="198.5" y2="138" stroke-width="2.2" />
+
+                    <text x="110" y="114" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="4" stroke="none">VIKASH</text>
+                    <text x="110" y="128" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="8.6" font-weight="700" letter-spacing="3.6" stroke="none">APPROVED</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="note-actions">
+            <div class="note-action-group">
+              <button id="replay-letter-btn" class="pill-mini accent-rose" type="button">↻ Replay Typing &amp; Seal</button>
+              <button id="show-full-letter-btn" class="pill-mini accent-gold" type="button">Show Full Note</button>
+            </div>
+            <a href="#gallery" class="pill-mini accent-cyan">Explore Memories ↓</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="div-line"></span><span class="div-gems">🌙 🌹 ✨</span><span class="div-line"></span>
+    </div>
+
+    <!-- 3. GALLERY WITH PRISMATIC GLASS-SCREEN CHAMAK -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge badge-violet">01 &middot; Captured Moments</span>
+          <h2 class="section-title rainbow-text">Precious Memories of Prisha</h2>
+          <p class="section-sub">Six photographs framed in glowing crystal glass and color.</p>
+        </div>
+
+        <div class="cinema-frame" id="slideshow-box">
+          <div class="cinema-viewport glass-pane prism-border" id="cinema-click-area">
+            <img id="slideshow-backdrop" class="slideshow-backdrop" src="1.png" alt="" aria-hidden="true" data-idx="0" />
+            <img id="slideshow-img" class="slideshow-img" src="1.png" alt="Prisha photograph 1" data-idx="0" />
+            <div class="glass-reflection-static" aria-hidden="true"></div>
+            <div class="glass-gleam" aria-hidden="true"></div>
+            <div class="slide-progress-track" aria-hidden="true"><span id="slide-progress-bar"></span></div>
+          </div>
+
+          <div class="cinema-bar">
+            <div class="cinema-info">
+              <span id="slideshow-counter" class="mono-counter">01 / 06</span>
+              <span id="slideshow-label" class="cinema-caption">Memory I ✨</span>
+            </div>
+            <div class="cinema-controls">
+              <button id="slide-prev" class="circle-btn" type="button" aria-label="Previous photo">‹</button>
+              <button id="slide-play" class="circle-btn" type="button" aria-label="Pause slideshow">❚❚</button>
+              <button id="slide-next" class="circle-btn" type="button" aria-label="Next photo">›</button>
+            </div>
+          </div>
+          <div class="slideshow-dots" id="slideshow-dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="editorial-grid">
+          <figure class="plate-card tone-rose reveal-card" data-index="0" tabindex="0" role="button" aria-label="View photo 1">
+            <div class="plate-glass glass-pane">
+              <img src="1.png" alt="Prisha Memory 1" data-idx="0" />
+              <div class="glass-reflection-static" aria-hidden="true"></div>
+              <div class="glass-gleam" aria-hidden="true"></div>
+            </div>
+            <figcaption class="plate-meta"><span class="plate-num">01</span><span class="plate-title">Memory I ✨</span></figcaption>
+          </figure>
+
+          <figure class="plate-card tone-violet offset reveal-card" data-index="1" tabindex="0" role="button" aria-label="View photo 2">
+            <div class="plate-glass glass-pane">
+              <img src="2.png" alt="Prisha Memory 2" data-idx="1" />
+              <div class="glass-reflection-static" aria-hidden="true"></div>
+              <div class="glass-gleam" aria-hidden="true"></div>
+            </div>
+            <figcaption class="plate-meta"><span class="plate-num">02</span><span class="plate-title">Memory II 🌹</span></figcaption>
+          </figure>
+
+          <figure class="plate-card tone-mint reveal-card" data-index="2" tabindex="0" role="button" aria-label="View photo 3">
+            <div class="plate-glass glass-pane">
+              <img src="3.png" alt="Prisha Memory 3" data-idx="2" />
+              <div class="glass-reflection-static" aria-hidden="true"></div>
+              <div class="glass-gleam" aria-hidden="true"></div>
+            </div>
+            <figcaption class="plate-meta"><span class="plate-num">03</span><span class="plate-title">Memory III 💖</span></figcaption>
+          </figure>
+
+          <figure class="plate-card tone-coral reveal-card" data-index="3" tabindex="0" role="button" aria-label="View photo 4">
+            <div class="plate-glass glass-pane">
+              <img src="4.png" alt="Prisha Memory 4" data-idx="3" />
+              <div class="glass-reflection-static" aria-hidden="true"></div>
+              <div class="glass-gleam" aria-hidden="true"></div>
+            </div>
+            <figcaption class="plate-meta"><span class="plate-num">04</span><span class="plate-title">Memory IV ✨</span></figcaption>
+          </figure>
+
+          <figure class="plate-card tone-cyan offset reveal-card" data-index="4" tabindex="0" role="button" aria-label="View photo 5">
+            <div class="plate-glass glass-pane">
+              <img src="5.png" alt="Prisha Memory 5" data-idx="4" />
+              <div class="glass-reflection-static" aria-hidden="true"></div>
+              <div class="glass-gleam" aria-hidden="true"></div>
+            </div>
+            <figcaption class="plate-meta"><span class="plate-num">05</span><span class="plate-title">Memory V 🌹</span></figcaption>
+          </figure>
+
+          <figure class="plate-card tone-gold reveal-card" data-index="5" tabindex="0" role="button" aria-label="View photo 6">
+            <div class="plate-glass glass-pane">
+              <img src="6.png" alt="Prisha Memory 6" data-idx="5" />
+              <div class="glass-reflection-static" aria-hidden="true"></div>
+              <div class="glass-gleam" aria-hidden="true"></div>
+            </div>
+            <figcaption class="plate-meta"><span class="plate-num">06</span><span class="plate-title">Memory VI 💖</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="div-line"></span><span class="div-gems">✨ ❤️ 🎆</span><span class="div-line"></span>
+    </div>
+
+    <!-- 4. FINAL SURPRISE CELEBRATION -->
+    <section id="finale" class="section finale-section">
+      <div class="container">
+        <div class="finale-card">
+          <span class="section-badge badge-gold">02 &middot; Final Wish</span>
+          <h2 class="finale-title">
+            <span class="rainbow-text">One More Wish For You, Prisha</span>
+            <span class="heart-beat">❤️</span>
+          </h2>
+          <p class="finale-line">May 2027 be the beginning of your most beautiful chapter.</p>
+          <p class="finale-sub">Stay Happy. Stay Blessed. Keep Smiling.</p>
+          <p class="finale-year">HAPPY NEW YEAR 2027 ✨</p>
+          <button id="finale-celebrate-btn" class="glow-cta" type="button">
+            <span class="cta-shimmer" aria-hidden="true"></span>
+            <span class="cta-label">CELEBRATE 2027 🎆</span>
+          </button>
+          <p class="sky-hint">Tip: Tap anywhere on the moonlit sky for colorful fireworks ✨</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-bar" aria-hidden="true"></div>
+      <p>Made with colorful love for <strong>Prisha</strong> &middot; Sealed by <strong>Vikash</strong> &middot; Happy New Year 2027 ❤️</p>
+    </footer>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox is-hidden" role="dialog" aria-modal="true" aria-label="Enlarged Photograph">
+    <button id="lightbox-close" class="lightbox-btn close" type="button" aria-label="Close lightbox">&times;</button>
+    <button id="lightbox-prev" class="lightbox-btn prev" type="button" aria-label="Previous photo">‹</button>
+    <div class="lightbox-stage">
+      <div class="lightbox-glass glass-pane prism-border">
+        <img id="lightbox-img" src="1.png" alt="Prisha enlarged photograph" data-idx="0" />
+        <div class="glass-reflection-static" aria-hidden="true"></div>
+      </div>
+      <div class="lightbox-footer">
+        <span id="lightbox-counter" class="mono-counter">01 / 06</span>
+        <span id="lightbox-caption" class="lightbox-caption">Memory I ✨</span>
+      </div>
+    </div>
+    <button id="lightbox-next" class="lightbox-btn next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <!-- FLOATING MUSIC PLAYER (song.mp3) -->
+  <div id="music-player" class="music-dock" aria-label="Background Music Player">
+    <audio id="bg-audio" src="song.mp3" loop preload="metadata"></audio>
+    <button id="music-toggle-btn" class="music-btn" type="button" aria-label="Play or pause music">
+      <svg id="music-play-svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+        <path d="M7 4.5l13 7.5-13 7.5V4.5z" />
+      </svg>
+    </button>
+    <div class="music-info">
+      <span class="music-title">Our Song</span>
+      <div class="eq-bars" id="music-visualizer" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="volume-control">
+      <button id="mute-btn" class="mute-btn" type="button" aria-label="Toggle mute">
+        <svg id="vol-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M11 5L6 9H3v6h3l5 4V5z"/>
+          <path d="M15.5 8.5a5 5 0 010 7"/>
+          <path d="M18.5 5.5a9 9 0 010 13"/>
+        </svg>
+      </button>
+      <input id="volume-slider" type="range" min="0" max="1" step="0.02" value="0.7" aria-label="Music volume" />
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    "use strict";
+
+    var FALLBACK_IMGS = [
+      "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzNhMGMzOCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzhhMWM1YyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2MDAiIGhlaWdodD0iNzUwIiBmaWxsPSJ1cmwoI2cxKSIvPjxjaXJjbGUgY3g9IjUyMCIgY3k9IjgwIiByPSIxNTAiIGZpbGw9IiNmZmQxNjYiIGZpbGwtb3BhY2l0eT0iMC4xNiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNjcwIiByPSIxNjAiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wOCIvPjxyZWN0IHg9IjI4IiB5PSIyOCIgd2lkdGg9IjU0NCIgaGVpZ2h0PSI2OTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZDE2NiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI1MjAiIGhlaWdodD0iNjcwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmQxNjYiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMDAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjMiIGZpbGw9IiNmZmQxNjYiPlBSSVNIQSAmIzgyMjY7IDAxPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMzg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIxNTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmQxNjYiIGZpbGwtb3BhY2l0eT0iMC4xOCI+STwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjM2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMzgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmY4ZmMiPk1lbW9yeSBJPC90ZXh0PjxsaW5lIHgxPSIyNTIiIHkxPSIzOTIiIHgyPSIzNDgiIHkyPSIzOTIiIHN0cm9rZT0iI2ZmZDE2NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzAwIiB5PSI0MjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjZjJlOGY4Ij4xLnBuZzwvdGV4dD48L3N2Zz4=",
+      "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImcyIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzE2MTA0OCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzYyMjI4YSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2MDAiIGhlaWdodD0iNzUwIiBmaWxsPSJ1cmwoI2cyKSIvPjxjaXJjbGUgY3g9IjUyMCIgY3k9IjgwIiByPSIxNTAiIGZpbGw9IiNmNDcyYjYiIGZpbGwtb3BhY2l0eT0iMC4xNiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNjcwIiByPSIxNjAiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wOCIvPjxyZWN0IHg9IjI4IiB5PSIyOCIgd2lkdGg9IjU0NCIgaGVpZ2h0PSI2OTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y0NzJiNiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI1MjAiIGhlaWdodD0iNjcwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmNDcyYjYiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMDAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjMiIGZpbGw9IiNmNDcyYjYiPlBSSVNIQSAmIzgyMjY7IDAyPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMzg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIxNTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmNDcyYjYiIGZpbGwtb3BhY2l0eT0iMC4xOCI+SUk8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIzNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmOGZjIj5NZW1vcnkgSUk8L3RleHQ+PGxpbmUgeDE9IjI1MiIgeTE9IjM5MiIgeDI9IjM0OCIgeTI9IjM5MiIgc3Ryb2tlPSIjZjQ3MmI2IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMDAiIHk9IjQyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNmMmU4ZjgiPjIucG5nPC90ZXh0Pjwvc3ZnPg==",
+      "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImczIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBhMmM0NCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzFhNjY4NCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2MDAiIGhlaWdodD0iNzUwIiBmaWxsPSJ1cmwoI2czKSIvPjxjaXJjbGUgY3g9IjUyMCIgY3k9IjgwIiByPSIxNTAiIGZpbGw9IiM2ZWU3YjciIGZpbGwtb3BhY2l0eT0iMC4xNiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNjcwIiByPSIxNjAiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wOCIvPjxyZWN0IHg9IjI4IiB5PSIyOCIgd2lkdGg9IjU0NCIgaGVpZ2h0PSI2OTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZlZTdiNyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI1MjAiIGhlaWdodD0iNjcwIiBmaWxsPSJub25lIiBzdHJva2U9IiM2ZWU3YjciIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMDAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjMiIGZpbGw9IiM2ZWU3YjciPlBSSVNIQSAmIzgyMjY7IDAzPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMzg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIxNTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM2ZWU3YjciIGZpbGwtb3BhY2l0eT0iMC4xOCI+SUlJPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMzYyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIzOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZjhmYyI+TWVtb3J5IElJSTwvdGV4dD48bGluZSB4MT0iMjUyIiB5MT0iMzkyIiB4Mj0iMzQ4IiB5Mj0iMzkyIiBzdHJva2U9IiM2ZWU3YjciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMwMCIgeT0iNDI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNSIgZmlsbD0iI2YyZThmOCI+My5wbmc8L3RleHQ+PC9zdmc+",
+      "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9Imc0IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzRlMTQyYyIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2E4Mzg0OCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2MDAiIGhlaWdodD0iNzUwIiBmaWxsPSJ1cmwoI2c0KSIvPjxjaXJjbGUgY3g9IjUyMCIgY3k9IjgwIiByPSIxNTAiIGZpbGw9IiNmZmI3NzgiIGZpbGwtb3BhY2l0eT0iMC4xNiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNjcwIiByPSIxNjAiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wOCIvPjxyZWN0IHg9IjI4IiB5PSIyOCIgd2lkdGg9IjU0NCIgaGVpZ2h0PSI2OTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmYjc3OCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI1MjAiIGhlaWdodD0iNjcwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmI3NzgiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMDAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjMiIGZpbGw9IiNmZmI3NzgiPlBSSVNIQSAmIzgyMjY7IDA0PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMzg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIxNTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmI3NzgiIGZpbGwtb3BhY2l0eT0iMC4xOCI+SVY8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIzNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmOGZjIj5NZW1vcnkgSVY8L3RleHQ+PGxpbmUgeDE9IjI1MiIgeTE9IjM5MiIgeDI9IjM0OCIgeTI9IjM5MiIgc3Ryb2tlPSIjZmZiNzc4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMDAiIHk9IjQyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNmMmU4ZjgiPjQucG5nPC90ZXh0Pjwvc3ZnPg==",
+      "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9Imc1IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFjMGU0MCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzg2MTg1OCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2MDAiIGhlaWdodD0iNzUwIiBmaWxsPSJ1cmwoI2c1KSIvPjxjaXJjbGUgY3g9IjUyMCIgY3k9IjgwIiByPSIxNTAiIGZpbGw9IiM3ZGQzZmMiIGZpbGwtb3BhY2l0eT0iMC4xNiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNjcwIiByPSIxNjAiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wOCIvPjxyZWN0IHg9IjI4IiB5PSIyOCIgd2lkdGg9IjU0NCIgaGVpZ2h0PSI2OTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdkZDNmYyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI1MjAiIGhlaWdodD0iNjcwIiBmaWxsPSJub25lIiBzdHJva2U9IiM3ZGQzZmMiIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMDAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjMiIGZpbGw9IiM3ZGQzZmMiPlBSSVNIQSAmIzgyMjY7IDA1PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMzg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIxNTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM3ZGQzZmMiIGZpbGwtb3BhY2l0eT0iMC4xOCI+VjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjM2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMzgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmY4ZmMiPk1lbW9yeSBWPC90ZXh0PjxsaW5lIHgxPSIyNTIiIHkxPSIzOTIiIHgyPSIzNDgiIHkyPSIzOTIiIHN0cm9rZT0iIzdkZDNmYyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzAwIiB5PSI0MjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjZjJlOGY4Ij41LnBuZzwvdGV4dD48L3N2Zz4=",
+      "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9Imc2IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzJlMGUzZSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzcwMjI2NiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2MDAiIGhlaWdodD0iNzUwIiBmaWxsPSJ1cmwoI2c2KSIvPjxjaXJjbGUgY3g9IjUyMCIgY3k9IjgwIiByPSIxNTAiIGZpbGw9IiNmZGUwNDciIGZpbGwtb3BhY2l0eT0iMC4xNiIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNjcwIiByPSIxNjAiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wOCIvPjxyZWN0IHg9IjI4IiB5PSIyOCIgd2lkdGg9IjU0NCIgaGVpZ2h0PSI2OTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZkZTA0NyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cmVjdCB4PSI0MCIgeT0iNDAiIHdpZHRoPSI1MjAiIGhlaWdodD0iNjcwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZGUwNDciIHN0cm9rZS1vcGFjaXR5PSIwLjQ1IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMDAiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjMiIGZpbGw9IiNmZGUwNDciPlBSSVNIQSAmIzgyMjY7IDA2PC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMzg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIxNTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZGUwNDciIGZpbGwtb3BhY2l0eT0iMC4xOCI+Vkk8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSIzNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmOGZjIj5NZW1vcnkgVkk8L3RleHQ+PGxpbmUgeDE9IjI1MiIgeTE9IjM5MiIgeDI9IjM0OCIgeTI9IjM5MiIgc3Ryb2tlPSIjZmRlMDQ3IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMDAiIHk9IjQyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNmMmU4ZjgiPjYucG5nPC90ZXh0Pjwvc3ZnPg=="
+    ];
+
+    function applyFallback(img, idx) {
+      if (!img || img.dataset.fbApplied) return;
+      img.dataset.fbApplied = "1";
+      var i = (typeof idx === "number" && idx >= 0 && idx < FALLBACK_IMGS.length) ? idx : 0;
+      img.src = FALLBACK_IMGS[i];
+    }
+
+    // Bind automatic graceful fallback so even standalone prisha-2027.html never shows broken images
+    function wireFallbacks() {
+      var imgs = document.querySelectorAll("img[data-idx]");
+      for (var k = 0; k < imgs.length; k++) {
+        (function (el) {
+          el.addEventListener("error", function () {
+            applyFallback(el, parseInt(el.getAttribute("data-idx") || "0", 10));
+          });
+        })(imgs[k]);
+      }
+    }
+
+    var isOpened = false;
+
+    function initApp() {
+      wireFallbacks();
+
+      var audio = document.getElementById("bg-audio");
+      var musicToggleBtn = document.getElementById("music-toggle-btn");
+      var musicPlaySvg = document.getElementById("music-play-svg");
+      var visualizer = document.getElementById("music-visualizer");
+      var volumeSlider = document.getElementById("volume-slider");
+      var muteBtn = document.getElementById("mute-btn");
+      var volSvg = document.getElementById("vol-svg");
+
+      var PLAY_ICON = '<path d="M7 4.5l13 7.5-13 7.5V4.5z"/>';
+      var PAUSE_ICON = '<rect x="6" y="4.5" width="3.8" height="15"/><rect x="14.2" y="4.5" width="3.8" height="15"/>';
+      var VOL_ON_ICON = '<path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7"/><path d="M18.5 5.5a9 9 0 010 13"/>';
+      var VOL_OFF_ICON = '<path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M16 9l5 6M21 9l-5 6"/>';
+
+      var lastVol = 0.7;
+      try { audio.volume = lastVol; } catch (e) {}
+
+      function updateAudioUI(playing) {
+        musicPlaySvg.innerHTML = playing ? PAUSE_ICON : PLAY_ICON;
+        if (playing) visualizer.classList.add("playing");
+        else visualizer.classList.remove("playing");
+      }
+
+      function tryPlayMusic() {
+        try {
+          var p = audio.play();
+          if (p && typeof p.then === "function") {
+            p.then(function () { updateAudioUI(true); }).catch(function () { updateAudioUI(false); });
+          }
+        } catch (e) {
+          updateAudioUI(false);
+        }
+      }
+
+      musicToggleBtn.addEventListener("click", function () {
+        if (audio.paused) tryPlayMusic();
+        else { try { audio.pause(); } catch (e) {} updateAudioUI(false); }
+      });
+
+      volumeSlider.addEventListener("input", function (e) {
+        var v = parseFloat(e.target.value);
+        try {
+          audio.volume = v;
+          audio.muted = v === 0;
+        } catch (err) {}
+        if (v > 0) lastVol = v;
+        volSvg.innerHTML = audio.muted ? VOL_OFF_ICON : VOL_ON_ICON;
+      });
+
+      muteBtn.addEventListener("click", function () {
+        audio.muted = !audio.muted;
+        if (audio.muted) {
+          volumeSlider.value = "0";
+          volSvg.innerHTML = VOL_OFF_ICON;
+        } else {
+          var r = lastVol > 0 ? lastVol : 0.7;
+          try { audio.volume = r; } catch (e) {}
+          volumeSlider.value = String(r);
+          volSvg.innerHTML = VOL_ON_ICON;
+        }
+      });
+
+      /* Subtle Web Audio Stamp Thud */
+      var audioCtx = null;
+      function ensureAudioCtx() {
+        try {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return null;
+          if (!audioCtx) audioCtx = new AC();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          return audioCtx;
+        } catch (e) {
+          return null;
+        }
+      }
+      function playStampThud() {
+        var ctx = ensureAudioCtx();
+        if (!ctx || audio.muted) return;
+        try {
+          var now = ctx.currentTime;
+          var osc = ctx.createOscillator();
+          var gain = ctx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(148, now);
+          osc.frequency.exponentialRampToValueAtTime(42, now + 0.14);
+          gain.gain.setValueAtTime(0.26, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.17);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now);
+          osc.stop(now + 0.18);
+        } catch (e) {}
+      }
+
+      /* ====================================================================
+         COLORFUL CHARACTER-BY-CHARACTER TYPING + VIKASH MOHAR STAMP
+         ==================================================================== */
+      var letterSegments = [
+        { text: "Dear Prisha ", cls: "c-greeting" },
+        { text: "❤️", cls: "c-heart" },
+        { text: "\n\n", cls: "" },
+        { text: "As we welcome ", cls: "c-pearl" },
+        { text: "2027", cls: "c-gold" },
+        { text: ", I just want to wish you ", cls: "c-pearl" },
+        { text: "endless happiness", cls: "c-rose" },
+        { text: ", ", cls: "c-pearl" },
+        { text: "beautiful moments", cls: "c-gold" },
+        { text: " and ", cls: "c-pearl" },
+        { text: "countless reasons to smile", cls: "c-mint" },
+        { text: ".\n\n", cls: "c-pearl" },
+        { text: "May this new year bring ", cls: "c-pearl" },
+        { text: "new dreams", cls: "c-violet" },
+        { text: ", ", cls: "c-pearl" },
+        { text: "new achievements", cls: "c-cyan" },
+        { text: " and ", cls: "c-pearl" },
+        { text: "wonderful memories", cls: "c-coral" },
+        { text: " into your life.\n\n", cls: "c-pearl" },
+        { text: "Keep smiling", cls: "c-gold" },
+        { text: ", ", cls: "c-pearl" },
+        { text: "keep shining", cls: "c-rose" },
+        { text: " and never stop being the ", cls: "c-pearl" },
+        { text: "beautiful person", cls: "c-mint" },
+        { text: " you are.\n\n", cls: "c-pearl" },
+        { text: "You deserve ", cls: "c-pearl" },
+        { text: "all the happiness", cls: "c-violet", rainbow: true },
+        { text: " in the world.\n\n", cls: "c-pearl" },
+        { text: "HAPPY NEW YEAR, PRISHA! ", cls: "c-final", rainbow: true },
+        { text: "❤️", cls: "c-heart" }
+      ];
+
+      function splitGraphemes(str) {
+        var out = [];
+        var i = 0;
+        while (i < str.length) {
+          var code = str.charCodeAt(i);
+          var ch;
+          if (code >= 0xD800 && code <= 0xDBFF && i + 1 < str.length) {
+            ch = str.slice(i, i + 2);
+            i += 2;
+          } else {
+            ch = str.charAt(i);
+            i += 1;
+          }
+          if (i < str.length && str.charCodeAt(i) === 0xFE0F) {
+            ch += str.charAt(i);
+            i += 1;
+          }
+          out.push(ch);
+        }
+        return out;
+      }
+
+      var typedTokens = [];
+      var rbIdx = 0;
+      for (var s = 0; s < letterSegments.length; s++) {
+        var seg = letterSegments[s];
+        var chars = splitGraphemes(seg.text);
+        for (var c = 0; c < chars.length; c++) {
+          var ch = chars[c];
+          if (ch === "\n") {
+            typedTokens.push({ ch: "\n", cls: "" });
+          } else if (seg.rainbow && ch.trim() !== "") {
+            typedTokens.push({ ch: ch, cls: seg.cls + " c-rb-" + (rbIdx % 6) });
+            rbIdx++;
+          } else {
+            typedTokens.push({ ch: ch, cls: seg.cls });
+          }
+        }
+      }
+
+      var typedEl = document.getElementById("typed-letter");
+      var typingCursor = document.getElementById("typing-cursor");
+      var typingStatus = document.getElementById("typing-status");
+      var noteProgressBar = document.getElementById("note-progress-bar");
+      var noteCard = document.getElementById("stationery-card");
+      var stampEl = document.getElementById("vikash-mohar");
+      var stampSlot = stampEl.parentNode;
+      var wave1 = document.getElementById("stamp-shockwave-1");
+      var wave2 = document.getElementById("stamp-shockwave-2");
+      var confettiBox = document.getElementById("stamp-confetti");
+
+      var typingTimer = null;
+      var stampTimer = null;
+      var currentRunId = 0;
+      var currentWordEl = null;
+
+      function resetStamp() {
+        clearTimeout(stampTimer);
+        stampEl.classList.remove("stamped");
+        stampSlot.classList.remove("is-stamped");
+        wave1.classList.remove("pulse");
+        wave2.classList.remove("pulse");
+        noteCard.classList.remove("stamp-shake");
+        confettiBox.innerHTML = "";
+        typingCursor.style.display = "inline-block";
+      }
+
+      function spawnStampConfetti() {
+        var colors = ["#ff5d9e", "#ffd166", "#5ef2c8", "#38bdf8", "#c084fc", "#ff926b", "#ffffff"];
+        confettiBox.innerHTML = "";
+        var total = 18;
+        for (var i = 0; i < total; i++) {
+          var bit = document.createElement("span");
+          bit.className = "confetti-bit";
+          var angle = (Math.PI * 2 * i) / total + (Math.random() - 0.5) * 0.25;
+          var dist = 60 + Math.random() * 52;
+          bit.style.background = colors[i % colors.length];
+          bit.style.setProperty("--dx", "calc(-50% + " + Math.round(Math.cos(angle) * dist) + "px)");
+          bit.style.setProperty("--dy", "calc(-50% + " + Math.round(Math.sin(angle) * dist) + "px)");
+          bit.style.setProperty("--rot", Math.round((Math.random() - 0.5) * 400) + "deg");
+          confettiBox.appendChild(bit);
+        }
+      }
+
+      function triggerMoharStamp(runId) {
+        if (runId !== currentRunId) return;
+        clearTimeout(stampTimer);
+        typingCursor.style.display = "none";
+        typingStatus.textContent = "Stamping official seal...";
+        typingStatus.style.color = "#ffd166";
+
+        void stampEl.offsetWidth;
+        stampSlot.classList.add("is-stamped");
+        stampEl.classList.add("stamped");
+
+        stampTimer = setTimeout(function () {
+          if (runId !== currentRunId) return;
+          wave1.classList.add("pulse");
+          wave2.classList.add("pulse");
+          noteCard.classList.add("stamp-shake");
+          spawnStampConfetti();
+          playStampThud();
+          typingStatus.textContent = "Officially Sealed by Vikash ✓";
+          typingStatus.style.color = "#5ef2c8";
+        }, 185);
+      }
+
+      function appendToken(tok) {
+        if (tok.ch === "\n") {
+          currentWordEl = null;
+          typedEl.appendChild(document.createElement("br"));
+          return;
+        }
+        if (tok.ch === " ") {
+          currentWordEl = null;
+          var sp = document.createElement("span");
+          sp.className = "typed-space " + tok.cls;
+          sp.textContent = " ";
+          typedEl.appendChild(sp);
+          return;
+        }
+        if (!currentWordEl) {
+          currentWordEl = document.createElement("span");
+          currentWordEl.className = "typed-word";
+          typedEl.appendChild(currentWordEl);
+        }
+        var cs = document.createElement("span");
+        cs.className = "typed-char " + tok.cls;
+        cs.textContent = tok.ch;
+        currentWordEl.appendChild(cs);
+      }
+
+      function runTypewriter() {
+        currentRunId++;
+        var runId = currentRunId;
+        clearTimeout(typingTimer);
+        resetStamp();
+        currentWordEl = null;
+        typedEl.innerHTML = "";
+        noteProgressBar.style.width = "0%";
+        typingStatus.textContent = "Writing your note...";
+        typingStatus.style.color = "#ff9ec4";
+
+        var i = 0;
+        var total = typedTokens.length;
+        function step() {
+          if (runId !== currentRunId) return;
+          if (i < total) {
+            var tok = typedTokens[i];
+            appendToken(tok);
+            i++;
+            noteProgressBar.style.width = Math.round((i / total) * 100) + "%";
+            var delay = 36;
+            if (tok.ch === "\n") delay = 175;
+            else if (tok.ch === "." || tok.ch === "!") delay = 165;
+            else if (tok.ch === ",") delay = 105;
+            else if (tok.ch === " ") delay = 24;
+            typingTimer = setTimeout(step, delay);
+          } else {
+            typingStatus.textContent = "Ready to seal...";
+            typingStatus.style.color = "#ffd166";
+            stampTimer = setTimeout(function () { triggerMoharStamp(runId); }, 500);
+          }
+        }
+        step();
+      }
+
+      document.getElementById("replay-letter-btn").addEventListener("click", function () {
+        ensureAudioCtx();
+        runTypewriter();
+      });
+      document.getElementById("show-full-letter-btn").addEventListener("click", function () {
+        ensureAudioCtx();
+        currentRunId++;
+        var runId = currentRunId;
+        clearTimeout(typingTimer);
+        resetStamp();
+        currentWordEl = null;
+        typedEl.innerHTML = "";
+        for (var j = 0; j < typedTokens.length; j++) appendToken(typedTokens[j]);
+        noteProgressBar.style.width = "100%";
+        stampTimer = setTimeout(function () { triggerMoharStamp(runId); }, 120);
+      });
+
+      /* ====================================================================
+         OPENING BUTTON — GUARANTEED TO OPEN IMMEDIATELY ON CLICK OR TAP
+         ==================================================================== */
+      var openingScreen = document.getElementById("opening-screen");
+      var openBtn = document.getElementById("open-surprise-btn");
+      var mainContent = document.getElementById("main-content");
+      var siteHeader = document.getElementById("site-header");
+
+      function openSurprise() {
+        if (isOpened) return;
+        isOpened = true;
+        ensureAudioCtx();
+        mainContent.classList.remove("is-hidden");
+        mainContent.setAttribute("aria-hidden", "false");
+        document.body.classList.remove("locked");
+        try { window.scrollTo(0, 0); } catch (e) {}
+        openingScreen.classList.add("is-open");
+        setTimeout(function () { siteHeader.classList.add("is-visible"); }, 380);
+        tryPlayMusic();
+        launchSalute(5);
+        setTimeout(runTypewriter, 620);
+      }
+
+      window.__openSurprise = openSurprise;
+      openBtn.addEventListener("click", openSurprise);
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 36) siteHeader.classList.add("scrolled");
+        else siteHeader.classList.remove("scrolled");
+      }, { passive: true });
+
+      /* 3D 2027 subtle desktop tilt */
+      var year3d = document.getElementById("year-3d");
+      if (year3d && window.matchMedia && window.matchMedia("(hover: hover)").matches) {
+        window.addEventListener("pointermove", function (e) {
+          if (!isOpened) return;
+          var nx = (e.clientX / window.innerWidth - 0.5) * 2;
+          var ny = (e.clientY / window.innerHeight - 0.5) * 2;
+          year3d.style.transform = "rotateY(" + (nx * 10) + "deg) rotateX(" + (-ny * 7) + "deg)";
+        }, { passive: true });
+      }
+
+      /* ====================================================================
+         GALLERY SLIDESHOW + SWIPE + LIGHTBOX (with automatic fallback)
+         ==================================================================== */
+      var photos = [
+        { src: "1.png", label: "Memory I ✨", num: "01" },
+        { src: "2.png", label: "Memory II 🌹", num: "02" },
+        { src: "3.png", label: "Memory III 💖", num: "03" },
+        { src: "4.png", label: "Memory IV ✨", num: "04" },
+        { src: "5.png", label: "Memory V 🌹", num: "05" },
+        { src: "6.png", label: "Memory VI 💖", num: "06" }
+      ];
+
+      var SLIDE_DURATION = 5000;
+      var slideIndex = 0;
+      var isPlayingSlides = true;
+      var slideStart = Date.now();
+
+      var slideshowImg = document.getElementById("slideshow-img");
+      var slideshowBackdrop = document.getElementById("slideshow-backdrop");
+      var slideshowCounter = document.getElementById("slideshow-counter");
+      var slideshowLabel = document.getElementById("slideshow-label");
+      var slideshowDots = document.getElementById("slideshow-dots");
+      var progressBar = document.getElementById("slide-progress-bar");
+      var slidePlayBtn = document.getElementById("slide-play");
+
+      for (var d = 0; d < photos.length; d++) {
+        var dot = document.createElement("span");
+        if (d === 0) dot.classList.add("active");
+        slideshowDots.appendChild(dot);
+      }
+
+      function setImgWithFallback(el, idx) {
+        delete el.dataset.fbApplied;
+        el.setAttribute("data-idx", String(idx));
+        el.src = photos[idx].src;
+      }
+
+      function showSlide(idx) {
+        slideIndex = (idx + photos.length) % photos.length;
+        var item = photos[slideIndex];
+        slideshowImg.classList.add("is-swapping");
+        setTimeout(function () {
+          setImgWithFallback(slideshowImg, slideIndex);
+          setImgWithFallback(slideshowBackdrop, slideIndex);
+          slideshowImg.alt = "Prisha " + item.label;
+          slideshowCounter.textContent = item.num + " / 0" + photos.length;
+          slideshowLabel.textContent = item.label;
+          var dotSpans = slideshowDots.querySelectorAll("span");
+          for (var i = 0; i < dotSpans.length; i++) {
+            if (i === slideIndex) dotSpans[i].classList.add("active");
+            else dotSpans[i].classList.remove("active");
+          }
+          slideshowImg.classList.remove("is-swapping");
+        }, 190);
+        slideStart = Date.now();
+      }
+
+      setInterval(function () {
+        if (!isPlayingSlides || !isOpened) return;
+        var elapsed = Date.now() - slideStart;
+        var pct = Math.min(100, (elapsed / SLIDE_DURATION) * 100);
+        progressBar.style.width = pct + "%";
+        if (elapsed >= SLIDE_DURATION) showSlide(slideIndex + 1);
+      }, 120);
+
+      document.getElementById("slide-prev").addEventListener("click", function () { showSlide(slideIndex - 1); });
+      document.getElementById("slide-next").addEventListener("click", function () { showSlide(slideIndex + 1); });
+      slidePlayBtn.addEventListener("click", function () {
+        isPlayingSlides = !isPlayingSlides;
+        slidePlayBtn.textContent = isPlayingSlides ? "❚❚" : "▶";
+        if (isPlayingSlides) slideStart = Date.now();
+      });
+      document.getElementById("cinema-click-area").addEventListener("click", function () { openLightbox(slideIndex); });
+
+      function attachSwipe(el, onLeft, onRight) {
+        var sx = 0, sy = 0;
+        el.addEventListener("touchstart", function (e) {
+          sx = e.changedTouches[0].screenX;
+          sy = e.changedTouches[0].screenY;
+        }, { passive: true });
+        el.addEventListener("touchend", function (e) {
+          var dx = e.changedTouches[0].screenX - sx;
+          var dy = e.changedTouches[0].screenY - sy;
+          if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)) {
+            if (dx < 0) onLeft(); else onRight();
+          }
+        }, { passive: true });
+      }
+      attachSwipe(document.getElementById("slideshow-box"), function () { showSlide(slideIndex + 1); }, function () { showSlide(slideIndex - 1); });
+
+      var lightbox = document.getElementById("lightbox");
+      var lightboxImg = document.getElementById("lightbox-img");
+      var lightboxCaption = document.getElementById("lightbox-caption");
+      var lightboxCounter = document.getElementById("lightbox-counter");
+      var lightboxIndex = 0;
+
+      function openLightbox(idx) {
+        lightboxIndex = (idx + photos.length) % photos.length;
+        var item = photos[lightboxIndex];
+        setImgWithFallback(lightboxImg, lightboxIndex);
+        lightboxImg.alt = "Prisha " + item.label;
+        lightboxCaption.textContent = item.label;
+        lightboxCounter.textContent = item.num + " / 0" + photos.length;
+        lightbox.classList.remove("is-hidden");
+      }
+      function closeLightbox() { lightbox.classList.add("is-hidden"); }
+
+      var cards = document.querySelectorAll(".plate-card");
+      for (var cIdx = 0; cIdx < cards.length; cIdx++) {
+        (function (card) {
+          var idx = parseInt(card.getAttribute("data-index") || "0", 10);
+          card.addEventListener("click", function () { openLightbox(idx); });
+          card.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(idx); }
+          });
+        })(cards[cIdx]);
+      }
+      document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox-prev").addEventListener("click", function () { openLightbox(lightboxIndex - 1); });
+      document.getElementById("lightbox-next").addEventListener("click", function () { openLightbox(lightboxIndex + 1); });
+      lightbox.addEventListener("click", function (e) { if (e.target === lightbox) closeLightbox(); });
+      attachSwipe(lightbox, function () { openLightbox(lightboxIndex + 1); }, function () { openLightbox(lightboxIndex - 1); });
+
+      document.addEventListener("keydown", function (e) {
+        if (lightbox.classList.contains("is-hidden")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") openLightbox(lightboxIndex - 1);
+        if (e.key === "ArrowRight") openLightbox(lightboxIndex + 1);
+      });
+
+      /* ====================================================================
+         SINGLE MOBILE-OPTIMIZED CANVAS: STARS + HEARTS + PETALS + FIREWORKS
+         ==================================================================== */
+      var canvas = document.getElementById("fx-canvas");
+      var ctx = canvas && canvas.getContext ? canvas.getContext("2d") : null;
+      var W = window.innerWidth;
+      var H = window.innerHeight;
+      var isMobile = W < 680;
+
+      var palette = [
+        [255, 93, 158],
+        [255, 209, 102],
+        [192, 132, 252],
+        [56, 189, 248],
+        [94, 242, 200],
+        [255, 146, 107]
+      ];
+      var petalColors = [
+        ["#ff85b3", "#ff2e7a"],
+        ["#ffd166", "#ff6b6b"],
+        ["#d8b4fe", "#ff5d9e"],
+        ["#ffb5a7", "#ff4d8d"]
+      ];
+
+      var stars = [];
+      var hearts = [];
+      var petals = [];
+      var rockets = [];
+      var sparks = [];
+
+      function mkPetal(randomY) {
+        var pc = petalColors[Math.floor(Math.random() * petalColors.length)];
+        return {
+          x: Math.random() * W,
+          y: randomY ? Math.random() * H : -20,
+          size: 6 + Math.random() * 6,
+          vy: 0.45 + Math.random() * 0.65,
+          amp: 0.4 + Math.random() * 0.85,
+          freq: 0.01 + Math.random() * 0.015,
+          ph: Math.random() * Math.PI * 2,
+          rot: Math.random() * Math.PI * 2,
+          rspd: (Math.random() - 0.5) * 0.03,
+          c1: pc[0], c2: pc[1]
+        };
+      }
+
+      function mkHeart(randomY) {
+        var col = palette[Math.floor(Math.random() * 3)];
+        return {
+          x: Math.random() * W,
+          y: randomY ? Math.random() * H : H + 20,
+          size: 6 + Math.random() * 6,
+          vy: -(0.3 + Math.random() * 0.45),
+          sway: Math.random() * Math.PI * 2,
+          col: col,
+          alpha: 0.2 + Math.random() * 0.22
+        };
+      }
+
+      function resizeCanvas() {
+        if (!ctx) return;
+        W = window.innerWidth;
+        H = window.innerHeight;
+        isMobile = W < 680;
+        var dpr = isMobile ? Math.min(window.devicePixelRatio || 1, 1.5) : Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.floor(W * dpr);
+        canvas.height = Math.floor(H * dpr);
+        canvas.style.width = W + "px";
+        canvas.style.height = H + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        stars = [];
+        var sCount = isMobile ? 42 : 76;
+        for (var i = 0; i < sCount; i++) {
+          stars.push({
+            x: Math.random() * W,
+            y: Math.random() * H * 0.9,
+            r: 0.6 + Math.random() * 1.4,
+            ph: Math.random() * Math.PI * 2,
+            sp: 0.01 + Math.random() * 0.018,
+            col: palette[Math.floor(Math.random() * palette.length)]
+          });
+        }
+        hearts = [];
+        var hCount = isMobile ? 6 : 11;
+        for (var j = 0; j < hCount; j++) hearts.push(mkHeart(true));
+
+        petals = [];
+        var pCount = isMobile ? 9 : 16;
+        for (var p = 0; p < pCount; p++) petals.push(mkPetal(true));
+      }
+
+      function launchRocket(tx, ty) {
+        if (!ctx) return;
+        var targetX = (typeof tx === "number") ? tx : W * (0.14 + Math.random() * 0.72);
+        var targetY = (typeof ty === "number") ? ty : H * (0.12 + Math.random() * 0.34);
+        var sx = targetX + (Math.random() - 0.5) * 80;
+        var sy = H + 10;
+        var frames = 28 + Math.random() * 12;
+        rockets.push({
+          x: sx, y: sy,
+          vx: (targetX - sx) / frames,
+          vy: (targetY - sy) / frames,
+          ty: targetY,
+          col: palette[Math.floor(Math.random() * palette.length)],
+          trail: []
+        });
+      }
+
+      function explode(x, y) {
+        var c1 = palette[Math.floor(Math.random() * palette.length)];
+        var c2 = palette[Math.floor(Math.random() * palette.length)];
+        var cnt = isMobile ? 34 : 56;
+        for (var i = 0; i < cnt; i++) {
+          var a = (Math.PI * 2 * i) / cnt + (Math.random() - 0.5) * 0.16;
+          var ring = (i % 3 === 0) ? 0.56 : 1;
+          var spd = (2.1 + Math.random() * 2.2) * ring;
+          sparks.push({
+            x: x, y: y,
+            vx: Math.cos(a) * spd,
+            vy: Math.sin(a) * spd,
+            alpha: 1,
+            decay: 0.014 + Math.random() * 0.011,
+            size: 1.2 + Math.random() * 1.6,
+            col: (i % 2 === 0) ? c1 : c2
+          });
+        }
+      }
+
+      function launchSalute(times) {
+        var n = times || 5;
+        for (var i = 0; i < n; i++) {
+          setTimeout(function () { launchRocket(); }, i * 310);
+        }
+      }
+
+      function renderFrame() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, W, H);
+
+        // Stars
+        for (var i = 0; i < stars.length; i++) {
+          var st = stars[i];
+          st.ph += st.sp;
+          var a = 0.25 + (Math.sin(st.ph) * 0.5 + 0.5) * 0.72;
+          ctx.fillStyle = "rgba(" + st.col[0] + "," + st.col[1] + "," + st.col[2] + "," + a.toFixed(2) + ")";
+          ctx.beginPath();
+          ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Floating Hearts
+        for (var j = 0; j < hearts.length; j++) {
+          var fh = hearts[j];
+          fh.sway += 0.015;
+          fh.x += Math.sin(fh.sway) * 0.35;
+          fh.y += fh.vy;
+          if (fh.y < -24) { hearts[j] = mkHeart(false); continue; }
+          ctx.save();
+          ctx.translate(fh.x, fh.y);
+          var hs = fh.size;
+          ctx.fillStyle = "rgba(" + fh.col[0] + "," + fh.col[1] + "," + fh.col[2] + "," + fh.alpha + ")";
+          ctx.beginPath();
+          ctx.moveTo(0, hs * 0.3);
+          ctx.bezierCurveTo(-hs, -hs * 0.4, -hs * 0.6, -hs * 1.1, 0, -hs * 0.45);
+          ctx.bezierCurveTo(hs * 0.6, -hs * 1.1, hs, -hs * 0.4, 0, hs * 0.3);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // Falling Rose Petals
+        for (var p = 0; p < petals.length; p++) {
+          var pt = petals[p];
+          pt.ph += pt.freq;
+          pt.x += Math.sin(pt.ph) * pt.amp;
+          pt.y += pt.vy;
+          pt.rot += pt.rspd;
+          if (pt.y > H + 26) { petals[p] = mkPetal(false); continue; }
+          ctx.save();
+          ctx.translate(pt.x, pt.y);
+          ctx.rotate(pt.rot);
+          ctx.globalAlpha = 0.68;
+          var pg = ctx.createLinearGradient(-pt.size, -pt.size, pt.size, pt.size);
+          pg.addColorStop(0, pt.c1);
+          pg.addColorStop(1, pt.c2);
+          ctx.fillStyle = pg;
+          ctx.beginPath();
+          ctx.moveTo(0, -pt.size);
+          ctx.bezierCurveTo(pt.size * 0.9, -pt.size * 0.65, pt.size, pt.size * 0.5, 0, pt.size);
+          ctx.bezierCurveTo(-pt.size, pt.size * 0.5, -pt.size * 0.9, -pt.size * 0.65, 0, -pt.size);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // Ascending Rockets
+        for (var r = rockets.length - 1; r >= 0; r--) {
+          var rk = rockets[r];
+          rk.trail.push([rk.x, rk.y]);
+          if (rk.trail.length > 7) rk.trail.shift();
+          rk.x += rk.vx;
+          rk.y += rk.vy;
+          for (var t = 0; t < rk.trail.length; t++) {
+            var ta = (t / rk.trail.length) * 0.72;
+            ctx.fillStyle = "rgba(" + rk.col[0] + "," + rk.col[1] + "," + rk.col[2] + "," + ta.toFixed(2) + ")";
+            ctx.beginPath();
+            ctx.arc(rk.trail[t][0], rk.trail[t][1], 1.7, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          if (rk.y <= rk.ty) {
+            explode(rk.x, rk.y);
+            rockets.splice(r, 1);
+          }
+        }
+
+        // Exploding Fireworks
+        for (var sp = sparks.length - 1; sp >= 0; sp--) {
+          var sk = sparks[sp];
+          sk.x += sk.vx;
+          sk.y += sk.vy;
+          sk.vy += 0.04;
+          sk.vx *= 0.978;
+          sk.alpha -= sk.decay;
+          if (sk.alpha <= 0) { sparks.splice(sp, 1); continue; }
+          ctx.fillStyle = "rgba(" + sk.col[0] + "," + sk.col[1] + "," + sk.col[2] + "," + sk.alpha.toFixed(2) + ")";
+          ctx.beginPath();
+          ctx.arc(sk.x, sk.y, sk.size, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        requestAnimationFrame(renderFrame);
+      }
+
+      if (ctx) {
+        resizeCanvas();
+        window.addEventListener("resize", resizeCanvas);
+        requestAnimationFrame(renderFrame);
+        setInterval(function () {
+          if (isOpened && sparks.length < 110) launchRocket();
+        }, 4400);
+      }
+
+      document.getElementById("finale-celebrate-btn").addEventListener("click", function () {
+        launchSalute(10);
+      });
+
+      document.addEventListener("click", function (e) {
+        if (!isOpened) return;
+        if (e.target.closest("button, a, input, .plate-card, .cinema-frame, .music-dock, .lightbox, .note-card")) return;
+        launchRocket(e.clientX, Math.min(e.clientY, H * 0.56));
+      });
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initApp);
+    } else {
+      initApp();
+    }
+  })();
+  </script>
+</body>
+</html>
